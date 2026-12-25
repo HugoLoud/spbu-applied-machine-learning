@@ -1,0 +1,1 @@
+Classify Russian movie sentiment as P (positive) or N (negative).

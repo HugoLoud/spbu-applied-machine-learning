@@ -1,0 +1,5 @@
+requests>=2.31
+dspy>=3.0,<4
+pandas>=2
+matplotlib>=3.7
+scikit-learn>=1.3

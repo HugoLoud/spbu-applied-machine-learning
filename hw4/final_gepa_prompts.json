@@ -1,0 +1,4 @@
+{
+  "before": "Classify Russian movie sentiment as P (positive) or N (negative).",
+  "after": "Classify Russian movie sentiment as P (positive) or N (negative) based on the overall tone and context of the review. Pay attention to any irony or contrast in the review and classify the sentiment accordingly. Provide a rationale for your classification in the feedback section if necessary."
+}
