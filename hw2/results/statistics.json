@@ -1,0 +1,40 @@
+{
+  "votes": 475536,
+  "tasks": 99319,
+  "workers": 7138,
+  "gold": 10079,
+  "gold_positive": 0.40490127988887786,
+  "vote_positive": 0.5842670165875979,
+  "redundancy": [
+    1392,
+    1715,
+    1565,
+    7216,
+    87431
+  ],
+  "mean_redundancy": 4.787966048792275,
+  "load_quantiles": [
+    1.0,
+    20.0,
+    40.0,
+    75.0,
+    145.0,
+    1354.0
+  ],
+  "load_mean": 66.62034183244606,
+  "top_10_share": 0.3944937922680933,
+  "pair_agreement": 0.6416295821717373,
+  "chance_adjusted": 0.26230590764912565,
+  "unanimous_multiple": 0.29624107753734924,
+  "five_gold_unanimous": 0.2963970088375255,
+  "five_other_unanimous": 0.2807836651612493,
+  "five_split": [
+    24687,
+    31685,
+    31059
+  ],
+  "ties": 2155,
+  "iterations": 156,
+  "max_change": 9.400950928828422e-07,
+  "zero_weights": 227
+}
