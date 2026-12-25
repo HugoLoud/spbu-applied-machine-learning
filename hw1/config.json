@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "threads": 1,
+  "batch_size": 16,
+  "unlabeled": 5000,
+  "threshold": 0.9,
+  "class_cap": 150,
+  "pseudo_weight": 0.4,
+  "epochs_per_stage": [2, 2, 2, 2, 2, 2],
+  "head_lr": 0.001,
+  "patience": 3
+}
