@@ -1,0 +1,4 @@
+dataset,k,silhouette,ari
+random,4,0.00842938,
+news,4,0.31900611,1.0
+clusters,16,0.77695729,1.0
