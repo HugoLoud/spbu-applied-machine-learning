@@ -1,0 +1,17 @@
+{
+  "seconds": 23.953985095000007,
+  "student": {
+    "requests": 47,
+    "missing_usage": 0,
+    "input_tokens": 8916,
+    "output_tokens": 1344,
+    "total_tokens": 10260
+  },
+  "teacher": {
+    "requests": 3,
+    "missing_usage": 0,
+    "input_tokens": 1587,
+    "output_tokens": 408,
+    "total_tokens": 1995
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "traces": [],
+  "train": [],
+  "demos": [],
+  "signature": {
+    "instructions": "Classify Russian movie sentiment as P (positive) or N (negative) based on the overall tone and context of the review. Pay attention to any irony or contrast in the review and classify the sentiment accordingly. Provide a rationale for your classification in the feedback section if necessary.",
+    "fields": [
+      {
+        "prefix": "Review:",
+        "description": "${review}"
+      },
+      {
+        "prefix": "Label:",
+        "description": "Exactly P or N"
+      }
+    ]
+  },
+  "lm": null,
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.13",
+      "dspy": "3.5.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}
